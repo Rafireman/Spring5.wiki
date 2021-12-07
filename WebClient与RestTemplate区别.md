@@ -32,16 +32,5 @@
 Reactive framework使用一个事件驱动的架构，它提供了通过响应流API组合异步逻辑的方法。相对于同步阻塞式方案，响应式的方式能够使用更少的线程和系统资源来执行更多的逻辑。
 总结一下：和CPU分时复用线程一样，WebClient使用线程分时复用IO请求，未返回结果的Http请求就挂在队列里等着，直到相应报文返回，触发回调事件，线程再去处理。这就是WebClient能使用少量线程的原因。
 
-## 对比
-为了演示两者的区别，这里会提供大量并发客户端请求，看一看阻塞方案的性能是如何随着并发量增加而下降的，而非阻塞方案是如何保证稳定的性能的。
-
-首先，导入Spring boot的WebFlux依赖：
-
-    <dependency>
-        <groupId>org.springframework.boot</groupId>
-        <artifactId>spring-boot-starter-webflux</artifactId>
-    </dependency>
-
-
 
 
