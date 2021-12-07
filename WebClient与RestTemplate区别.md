@@ -36,8 +36,9 @@ Reactive framework使用一个事件驱动的架构，它提供了通过响应�
 为了演示两者的区别，这里会提供大量并发客户端请求，看一看阻塞方案的性能是如何随着并发量增加而下降的，而非阻塞方案是如何保证稳定的性能的。
 
 首先，导入Spring boot的WebFlux依赖：
-> <dependency>
+> 
+<dependency>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-webflux</artifactId>
 </dependency>
-
+> 
