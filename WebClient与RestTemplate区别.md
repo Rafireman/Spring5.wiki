@@ -37,10 +37,11 @@ Reactive framework使用一个事件驱动的架构，它提供了通过响应�
 
 首先，导入Spring boot的WebFlux依赖：
 
-***
+    <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-webflux</artifactId>
+    </dependency>
 
-<dependency>
-    <groupId>org.springframework.boot</groupId>
-    <artifactId>spring-boot-starter-webflux</artifactId>
-</dependency>
+
+
 
